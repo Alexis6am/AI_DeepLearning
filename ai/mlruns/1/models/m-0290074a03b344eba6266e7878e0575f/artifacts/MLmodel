@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/alexi/Desktop/Personal/Proyecto_DL/AI_DeepLearning/ai/mlruns/1/models/m-0290074a03b344eba6266e7878e0575f/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.8
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.5.1
+    skops_trusted_types: null
+mlflow_version: 3.18.0
+model_id: m-0290074a03b344eba6266e7878e0575f
+model_size_bytes: 633779
+model_uuid: m-0290074a03b344eba6266e7878e0575f
+prompts: null
+run_id: edc6e3b170cf487b9c7e941711e1e5f0
+utc_time_created: '2026-12-07 00:53:22.520283'
